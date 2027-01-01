@@ -271,16 +271,16 @@
     ]
   };
   const FALLBACK_LINKS = {
-    "note": "Paste each product's checkout URL (https://...) to activate its Buy button. Leave an empty string to keep the 'Checkout link not configured yet' state. If you open the site via file:// after editing this file, also run: node build-embed.mjs",
+    "note": "Each product's checkout URL (Stripe-hosted payment link). Checkout is live: after payment Stripe shows the download link and ZIP password on its confirmation page and in the receipt email. Opened over http(s), the site reads this file directly; build-embed.mjs copies it into app.js for file:// use.",
     "links": {
       "obsidian-life-os": {
-        "checkoutUrl": ""
+        "checkoutUrl": "https://buy.stripe.com/eVqfZibjzfvL4de0Ny3ZK05"
       },
       "writer-studio-vault": {
-        "checkoutUrl": ""
+        "checkoutUrl": "https://buy.stripe.com/00wfZi3R7fvL4de9k43ZK0Y"
       },
       "student-life-os-vault": {
-        "checkoutUrl": ""
+        "checkoutUrl": "https://buy.stripe.com/3cI4gAevLerHdNO8g03ZK0Z"
       }
     }
   };
