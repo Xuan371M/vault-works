@@ -1,0 +1,255 @@
+{
+  "store": {
+    "name": "Vault Works",
+    "tagline": "Plugin-free Obsidian vaults for life, writing and study",
+    "currency": "USD",
+    "currencySymbol": "$",
+    "priceNote": "One-time payment · USD"
+  },
+  "categories": [
+    {
+      "id": "obsidian",
+      "label": "Obsidian"
+    }
+  ],
+  "products": [
+    {
+      "slug": "obsidian-life-os",
+      "title": "Obsidian Life OS Vault",
+      "subtitle": "A plain-Markdown vault for daily notes, projects, goals and reviews — no plugins required.",
+      "price": 15,
+      "category": "obsidian",
+      "format": "Obsidian vault",
+      "formatLong": "Obsidian vault (.zip) — 32 Markdown notes, 6 templates",
+      "bytes": 49024,
+      "cover": "covers/obsidian-life-os.svg",
+      "coverAlt": "Obsidian Life OS Vault cover — Obsidian vault, $15",
+      "accent": "#5b21b6",
+      "accentSoft": "#eee7fb",
+      "facts": [
+        "32 notes",
+        "6 templates",
+        "8 folders",
+        "No community plugins"
+      ],
+      "description": [
+        "Life OS is a ready-to-use Obsidian vault that connects your days, projects, goals and reviews in one place. Unzip it, open the folder as a vault in Obsidian, and start with the Start Here note: a five-minute setup points Templates and Daily notes at the right folders. Both are built-in Obsidian features, so there is nothing to install and no subscription.",
+        "Inside are 26 worked example notes and 6 templates covering daily notes, a projects board, areas of life, goals, weekly, monthly and yearly reviews, meeting notes, a reading list and a decision log. Every note is plain Markdown that stays readable in any text editor, and every internal link already resolves — all 295 of them."
+      ],
+      "bestFor": "Obsidian users — or anyone curious about it — who want a thought-through structure instead of a blank vault and a folder full of half-finished notes.",
+      "includes": [
+        "Start Here guide with a five-minute setup and a short maintenance routine",
+        "8 numbered folders: Inbox, Daily, Projects, Areas, Goals, Templates, Reviews and Resources",
+        "6 templates: Daily Note, Weekly Review, Project, Goal, Meeting Notes and Area",
+        "26 example notes, including 4 projects, 5 areas, a worked goal, and weekly, monthly and yearly reviews",
+        "Built-in Obsidian features only — Templates, Daily notes, links, tags and properties; no community plugins",
+        "A zip that extracts to one Life OS folder"
+      ],
+      "deliverables": [
+        "../catalog/obsidian-life-os.zip"
+      ],
+      "contentsLabel": "The folders",
+      "contents": [
+        {
+          "name": "Start Here",
+          "detail": "Setup in five minutes, a map of the vault and a short maintenance routine."
+        },
+        {
+          "name": "00 Inbox",
+          "detail": "A capture point for notes that do not have a home yet."
+        },
+        {
+          "name": "01 Daily",
+          "detail": "A daily notes index plus two filled-in example days."
+        },
+        {
+          "name": "02 Projects",
+          "detail": "A projects board and four worked projects, from a personal website to a first 10K."
+        },
+        {
+          "name": "03 Areas",
+          "detail": "Five ongoing areas: Career & Work, Finances, Health & Fitness, Home & Environment, Relationships."
+        },
+        {
+          "name": "04 Goals",
+          "detail": "A yearly goals note and one fully worked goal with milestones and linked notes."
+        },
+        {
+          "name": "05 Templates",
+          "detail": "Daily Note, Weekly Review, Project, Goal, Meeting Notes and Area templates."
+        },
+        {
+          "name": "06 Reviews",
+          "detail": "A review index plus example weekly, monthly and yearly reviews."
+        },
+        {
+          "name": "07 Resources",
+          "detail": "Reading list, book notes, decision log, a sample meeting note and the maintenance guide."
+        }
+      ],
+      "fileSize": "48 KB"
+    },
+    {
+      "slug": "writer-studio-vault",
+      "title": "Writer Studio Vault",
+      "subtitle": "A plugin-free Obsidian workspace for planning, drafting and revising a novel — 49 notes, 10 templates.",
+      "price": 12,
+      "category": "obsidian",
+      "format": "Obsidian vault",
+      "formatLong": "Obsidian vault (.zip) — 49 Markdown notes, 10 templates",
+      "bytes": 118039,
+      "cover": "covers/writer-studio-vault.svg",
+      "coverAlt": "Writer Studio Vault cover — Obsidian vault, $12",
+      "accent": "#0f4c5c",
+      "accentSoft": "#dbeef2",
+      "facts": [
+        "49 notes",
+        "10 templates",
+        "519 wikilinks resolve",
+        "No community plugins"
+      ],
+      "description": [
+        "A novel is too many moving parts for one folder of loose notes: premise, cast, world rules, scene order, continuity, revision passes and query letters. Writer Studio Vault gives each part a clear home in plain Markdown and links them together, so you can move from a scene card to its chapter, from the chapter to the characters in it, and from a rejection to the next submission.",
+        "It runs on stock Obsidian only — no community plugins, no Dataview, no queries to maintain. The vault arrives with a fully linked speculative-fantasy sample project, The Salt Cartographer, so every system is shown working: act and chapter notes, three written characters, worldbuilding, scene cards, a continuity log, beta feedback, query drafts and a synopsis. All 519 wikilinks were checked and resolve."
+      ],
+      "bestFor": "Novelists and fiction writers who outline, draft and revise long-form stories in Obsidian and want a workspace that works in a fresh install with zero plugins.",
+      "includes": [
+        "49 Markdown notes in 10 organised folders: Start Here, Ideas & Inbox, Manuscript, Characters, Worldbuilding, Plot, Editing, Publishing, Templates and Daily",
+        "10 fill-in templates: Act, Chapter, Character Sheet, Scene Card, Location, Faction, Rules System, Timeline Entry, Idea Capture and Daily Note",
+        "A Manuscript Board in plain Markdown — each act and active chapter's status, word count, target and next action in one table",
+        "Plot tools: story-structure beats, scene cards, a subplot tracker and character arcs",
+        "Editing and publishing kit: revision checklist, continuity log, beta reader feedback tracker, query letter tracker, submissions log, blurb drafts and synopsis",
+        "A fully linked fictional sample project, The Salt Cartographer, woven through the vault",
+        "Plain UTF-8 Markdown that works on desktop and mobile with no third-party account"
+      ],
+      "deliverables": [
+        "../products-v2/writer-studio-vault/writer-studio-vault.zip"
+      ],
+      "contentsLabel": "Inside the vault",
+      "contents": [
+        {
+          "name": "00 Start Here",
+          "detail": "A 5-minute setup, a map of the vault and how the sample project is organised."
+        },
+        {
+          "name": "01 Ideas & Inbox",
+          "detail": "A capture point for premises, images and snippets before they have a home."
+        },
+        {
+          "name": "02 Manuscript",
+          "detail": "Act and chapter notes, example chapters and the Manuscript Board."
+        },
+        {
+          "name": "03 Characters",
+          "detail": "Character sheets plus three fully written fictional characters."
+        },
+        {
+          "name": "04 Worldbuilding",
+          "detail": "Locations, the rules system, factions and a timeline."
+        },
+        {
+          "name": "05 Plot",
+          "detail": "Premise, story-structure beats, scene cards and the subplot tracker."
+        },
+        {
+          "name": "06 Editing",
+          "detail": "Revision checklist, continuity log and beta reader feedback tracker."
+        },
+        {
+          "name": "07 Publishing",
+          "detail": "Query letter tracker, submissions log, blurb drafts and a synopsis."
+        },
+        {
+          "name": "08 Templates",
+          "detail": "The ten fill-in templates: Act, Chapter, Character Sheet, Scene Card, Location, Faction, Rules System, Timeline Entry, Idea Capture and Daily Note."
+        },
+        {
+          "name": "09 Daily",
+          "detail": "Daily note template and example writing-session logs."
+        }
+      ],
+      "fileSize": "115 KB"
+    },
+    {
+      "slug": "student-life-os-vault",
+      "title": "Student Life OS Vault",
+      "subtitle": "A plugin-free Obsidian vault for running a semester — courses, assignments, exams, lecture notes, habits and reviews.",
+      "price": 12,
+      "category": "obsidian",
+      "format": "Obsidian vault",
+      "formatLong": "Obsidian vault (.zip) — 43 Markdown notes, 10 templates",
+      "bytes": 105562,
+      "cover": "covers/student-life-os-vault.svg",
+      "coverAlt": "Student Life OS Vault cover — Obsidian vault, $12",
+      "accent": "#065f46",
+      "accentSoft": "#d9f5e8",
+      "facts": [
+        "43 notes",
+        "10 templates",
+        "614 wikilinks resolve",
+        "No community plugins"
+      ],
+      "description": [
+        "Student Life OS Vault is a complete semester operating system made of plain Markdown notes — built-in callouts, ordinary tables, task lists and wikilinks that work in a fresh Obsidian install. No Dataview queries to debug, no community plugins to maintain, and nothing that breaks the week before midterms.",
+        "The vault arrives fully populated with a coherent fictional Fall 2026 term so you can see how every piece connects, then rename the term and swap in your own courses. An assignment board, exam calendar, grade tracker that explains weighted marks, Cornell lecture notes, a weekly and monthly review rhythm, and habits tied to semester goals are all laid out and linked. All 614 wikilinks were checked and resolve."
+      ],
+      "bestFor": "Students who want one calm place for courses, deadlines, exams and notes in Obsidian — without plugins, subscriptions or a dashboard to maintain.",
+      "includes": [
+        "43 Markdown notes in 10 organised folders: Start Here, Inbox, Courses, Assignments, Exams, Lecture Notes, Goals & Habits, Reviews, Resources and Templates",
+        "10 fill-in templates: Course, Assignment, Exam Prep, Cornell Lecture Notes, Goal Plan, Habit Tracker, Weekly Review, Monthly Review, Resource Note and Daily Note",
+        "A filled Semester Dashboard with the week's deadlines, course status, priorities and quick links to every hub",
+        "Three complete fictional courses (PSY 101, MATH 151, CS 110) with assessment weights, key dates and weekly plans",
+        "An Assignment Board in plain Markdown, a grade tracker with weighted maths explained, and an exam calendar",
+        "Weekly Friday reviews and a month-end review that turn scattered notes into next week's top three priorities",
+        "Plain UTF-8 Markdown that works on desktop and mobile with no third-party account"
+      ],
+      "deliverables": [
+        "../products-v2/student-life-os-vault/student-life-os-vault.zip"
+      ],
+      "contentsLabel": "Inside the vault",
+      "contents": [
+        {
+          "name": "00 Start Here",
+          "detail": "A 5-minute setup, a map of the vault and a walkthrough of a Week 6 snapshot."
+        },
+        {
+          "name": "01 Inbox",
+          "detail": "A capture point for notes and tasks that do not have a home yet."
+        },
+        {
+          "name": "02 Courses",
+          "detail": "Course template and three worked fictional courses: PSY 101, MATH 151 and CS 110."
+        },
+        {
+          "name": "03 Assignments",
+          "detail": "Assignment Board, assignment template and four worked assignment notes."
+        },
+        {
+          "name": "04 Exams",
+          "detail": "Exam prep template, study session log and prep notes for the sample term."
+        },
+        {
+          "name": "05 Lecture Notes",
+          "detail": "Cornell lecture notes template plus worked samples."
+        },
+        {
+          "name": "06 Goals & Habits",
+          "detail": "Goal plan template, habit tracker template and sample semester goals and habits."
+        },
+        {
+          "name": "07 Reviews",
+          "detail": "Weekly and monthly review templates with worked examples."
+        },
+        {
+          "name": "08 Resources",
+          "detail": "Resource note template and a sample resource library."
+        },
+        {
+          "name": "09 Templates",
+          "detail": "The daily note template to round out the ten fill-in templates."
+        }
+      ],
+      "fileSize": "103 KB"
+    }
+  ]
+}
